@@ -1,37 +1,27 @@
 <p align="center"><img src="assets/icon.png" width="82" alt="聆刻"></p>
 
-# 聆刻 LectoLive
+# 聆刻 LectoLive · 德语课堂学习助手
 
-**听懂这一句，复习有出处。**  
-German–Chinese study tools for university students.
+在德国上课，刚听懂上半句，教授已经切到下一页了。我做了聆刻，想把德语原句、中文笔记和当时那页课件留在一起，方便下课后回看。
 
-聆刻把德语课堂里的原句、中文笔记和课件页放在一起。听课时对照原文，复习时回到老师讲这句话的地方。
+**[打开网页版](https://lectolive-goe.austriaeast.cloudapp.azure.com/login)　·　[查看安装方式](https://lectolive-goe.austriaeast.cloudapp.azure.com/install)　·　[反馈问题](FEEDBACK.md)**
 
-**当前状态：邀请制内测。** 这是产品展示与反馈仓库，不包含客户端或服务端源代码，也不提供公开安装包。
+> **邀请内测中。** 现在使用云端课堂需要受邀账号。仓库的 Code → Download ZIP 只下载介绍和示例图，不是软件安装包。完整自托管版还在测试，暂未提供公开下载。
 
-## 从一页课件开始
+![聆刻课堂示例：德语课件与本页中文笔记](assets/classroom.jpg)
 
-> **原句**　ATP dient als kurzfristiger Energiespeicher.  
-> **中文**　ATP 可以短期储存能量。  
-> **复习时问自己**　ATP 在细胞中有什么作用？
+## 上课时可以怎么用？
 
-![聆刻云端课堂：左侧为细胞生物学示例课件，右侧为对应页的中文笔记](assets/classroom.jpg)
+- **没听清老师的问题？** 对照德语和中文字幕，问课堂助手「老师刚才问了什么？」
+- **复习时找不到出处？** 从课件页回到对应笔记，结合原文和录音复核。
+- **想用德语答题？** 让助手根据课堂内容给出一句简短的德语回答，再检查专业词。
 
-*图为云端版演示课件，使用示例内容。*
+## 已有邀请，怎么开始？
 
-## 选择适合你的版本
+用电脑浏览器打开网页版，首次录音前请先取得许可。iPhone 用 Safari 打开站点，点「分享 → 添加到主屏幕」。第一次建议用自己朗读的短句测试麦克风和字幕。
 
-| 版本 | 适合谁 | 当前内测内容 |
-| --- | --- | --- |
-| 社区版 | 想自己练习德语的学生 | Mac 离线双语翻卡、错题回练。可选用自己的 DeepSeek API 翻译，费用由个人承担 |
-| 云端版 | 需要跟随课堂和课后回听的受邀学生 | 双语字幕、随页笔记、课堂问答和录音回放。不同设备的后台录音能力有差异 |
+## 想用自己的服务器？
 
-## 想参与试用？
+计划免费提供个人自托管版本，由你配置自己的模型 API，服务器和模型用量由你承担。请勿在 Issues 中提交密钥、账号、邮箱、真实课堂录音或同学资料。
 
-若本仓库已开启 Issues，可提交「试用意向」，注明设备平台和最想试的功能即可。不要公开联系方式、邀请码、真实课堂内容或 API 密钥。登记意向不等于获得试用账号。
-
-遇到问题时，请先看 [反馈说明](FEEDBACK.md)。个人使用条款和机构合作方式将在正式发布前另行说明。
-
----
-
-**English** · LectoLive is in invite-only testing. The Mac community edition offers offline bilingual flashcards and optional translation with your own DeepSeek API key. The cloud edition adds live captions, slide notes, classroom Q&A and playback. This repository is a product overview, not a source distribution. Please use fictional examples in feedback.
+如果你是从抖音来的，欢迎告诉我：你最想解决的是跟不上语速、听不懂专业词，还是课后整理太费时间？
